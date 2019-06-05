@@ -1,0 +1,1 @@
+not sure what a sidebar does heres a bunch of text. It looks like you are opted in to receive moodysanalytics email notifications, but don't have a verified domain email added. This organization requires a verified email from one of the following domains in order to receive email notifications for organization activity:
